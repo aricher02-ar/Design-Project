@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    background-color: lightskyblue;
+}
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    z-index: 3;
+}
+.header {
+    width: 100%;
+    height: 130px;
+    background-color: dodgerblue;
+    display: inline-block;
+    position: relative;
+    top: 47px;
+    z-index: 2; /*layering*/
+    text-align: center;
+    border: 2px solid darkblue;
+}
+.left_dolphin{
+    position: relative;
+    top: -63px;
+    left: 25px;
+    z-index: 2;
+    border: 2px solid darkblue;
+    padding: 2px 2px;
+}
+.right_dolphin{
+    position: relative;
+    top: -64px;
+    left: 800px;
+    z-index: 2;
+    border: 2px solid darkblue;
+    padding: 2px 2px;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /*display cannot pass the height and width of the document*/
+    background-color: dodgerblue;
+}
+ul li {
+    float: left; /*shifts to the left*/
+}
+ul li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    border: 1px solid darkblue;
+}
+ul li a:hover {
+    background-color: rgb(196, 196, 239);
+}
+.mkwii_dolphin {
+    position: relative;
+    top: -40px;
+    left: 420px;
+    border: 2px solid black;
+    z-index: 1;
+}
+.desc_mkwii_dolph {
+    position: relative;
+    top: -46px;
+    left: 470px;
+    width: 320px;
+    border: 2px solid black;
+    padding: 10px 10px;
+}
+.august_recap {
+    position: relative;
+    top: -25px;
+    left: 420px;
+    border: 2px solid black;
+}
+.vid_link {
+    position: relative;
+    top: 0px;
+    left: 80px;
+    border: 2px solid black;
+    padding: 10px 10px;
+    color: purple;
+}
+.top_text1 {
+    position: relative;
+    top: -300px;
+    left: 6px;
+    width: 405px;
+    border: 2px solid black;
+    text-align: center;
+    padding: 2px 2px;
+    
+}
+.top_text2 {
+    position: relative;
+    top: -560px;
+    left: 840px;
+    width: 405px;
+    border: 2px solid black;
+    text-align: center;
+    padding: 2px 2px;
+}
+.hr {
+    position: relative;
+    top: -480px;
+    width: 1256px;
+    height: 2px;
+    border: 3px solid black;
+}
+.what_mkwii {
+    position: relative;
+    top: -450px;
+    text-align: center;
+}
+.bottom_text1 {
+    position: relative;
+    top: -350px;
+    left: 10px;
+    width: 400px;
+    border: 2px solid black;
+    text-align: center;
+    padding: 2px 2px;
+}
+.bottom_text2 {
+    position: relative;
+    left: 429px;
+    width: 400px;
+    top: -280px;
+    border: 2px solid black;
+    text-align: center;
+    padding: 2px 2px;
+}
+.bottom_text3 {
+    position: relative;
+    top: -798px;
+    left: 850px;
+    width: 400px;
+    border: 2px solid black;
+    text-align: center;
+    padding: 2px 2px;
+}
+.cover_img {
+    position: relative;
+    left: 60px;
+    top: -770px;
+    border: 2px solid black;
+}
+.charac_selec {
+    position: relative;
+    left: 125px;
+    top: -1204px;
+    border: 2px solid black;
+}
+.wgm_race {
+    position: relative;
+    top: -890px;
+    left: 140px;
+    border: 2px solid black;
+}
+.bottom_text4 {
+    position: relative;
+    width: 390px;
+    top: -870px;
+    left: 848px;
+    border: 2px solid black;
+    text-align: center;
+    padding: 2px 2px;
+}
+.youtube_logo {
+    position: relative;
+    top: -975px;
+    left: 420px;
+}
+.discord_logo {
+    position: relative;
+    top: -975px;
+    left: 450px;
+}

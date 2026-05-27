@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    background-color: lightskyblue;
+}
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    z-index: 3;
+}
+.header {
+    width: 100%;
+    height: 130px;
+    background-color: dodgerblue;
+    display: inline-block;
+    position: relative;
+    top: 47px;
+    z-index: 2; /*layering*/
+    text-align: center;
+    border: 2px solid darkblue;
+}
+.left_dolphin{
+    position: relative;
+    top: -63px;
+    left: 25px;
+    z-index: 2;
+    border: 2px solid darkblue;
+}
+.right_dolphin{
+    position: relative;
+    top: -63px;
+    left: 850px;
+    z-index: 2;
+    border: 2px solid darkblue;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /*display cannot pass the height and width of the document*/
+    background-color: dodgerblue;
+}
+ul li {
+    float: left; /*shifts to the left*/
+}
+ul li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    border: 1px solid darkblue;
+}
+ul li a:hover {
+    background-color: rgb(196, 196, 239);
+}
+.top_text1 {
+    position: relative;
+    left: 300px;
+    text-align: center;
+    border: 2px solid black;
+    width: 610px;
+    padding: 2px 2px;
+}
+.about1 {
+    position: relative;
+    top: 10px;
+    left: 20px;
+    width: 1200px;
+    border: 2px solid black;
+    padding:2px 2px;
+    text-align: center;
+}
+.funky_logo {
+    position: relative;
+    top: 20px;
+    left: 110px;
+    width: 300px;
+    height: 300px;
+    border: 2px solid darkblue;
+}
+.vid_table {
+    position: relative;
+    top: -285px;
+    left: 500px;
+}
+.box1 {
+    background-image: url(Dark\ Gary\'s\ Mansion.png);
+    background-size: cover;
+    width: 200px;
+    height: 100px;
+    font-size: x-small;
+    text-align: center;
+}
+.box2 {
+    background-image: url(Pipeline\ Skyway\ Lap\ 1.png);
+    background-size: cover;
+    width: 200px;
+    height: 100px;
+    font-size: x-small;
+    text-align: center;
+}
+.box3 {
+    background-image: url(Grassland\ Mountain\ TAF.png);
+    background-size: cover;
+    width: 200px;
+    height: 100px;
+    font-size: x-small;
+    text-align: center;
+}
+.box4 {
+    background-image: url(Space\ Jam\ Stadium\ \(1\).png);
+    background-size: cover;
+    width: 200px;
+    height: 100px;
+    font-size: x-small;
+    text-align: center;
+}
+.box5 {
+    background-image: url(Wario\'s\ Gyatt\ Mine.png);
+    background-size: cover;
+    width: 200px;
+    height: 100px;
+    font-size: x-small;
+    text-align: center;
+}
+.box6 {
+    background-image: url(MKWii\ Thunbnail\ Mushroom\ Lagoon\ Zip\ Zip.png);
+    background-size: cover;
+    width: 200px;
+    height: 100px;
+    font-size: x-small;
+    text-align: center;
+}
+.box7 {
+    background-image: url(MKWii\ Thumbnail\ The\ Nether.png);
+    background-size: cover;
+    width: 200px;
+    height: 100px;
+    font-size: x-small;
+    text-align: center;
+}
+.box8 {
+    background-image: url(Hman\'s\ Minigames.png);
+    background-size: cover;
+    width: 200px;
+    height: 100px;
+    font-size: x-small;
+    text-align: center;
+}
+.box9 {
+    background-image: url(Cool\ Shroom\ Castle.png);
+    background-size: cover;
+    width: 200px;
+    height: 100px;
+    font-size: x-small;
+    text-align: center;
+}
+.aidan_youtube {
+    position: relative;
+    top: 40px;
+    left: -155px;
+    border: 2px solid darkblue;
+    padding: 5px 5px;
+}
+.form_desc {
+    position: relative;
+    top: -275px;
+    left: 90px;
+    width: 1100px;
+    text-align: center;
+    border: 2px solid black;
+    padding: 2px 2px;
+}
+.form {
+    position: relative;
+    top: -200px;
+    left: 20px;
+}

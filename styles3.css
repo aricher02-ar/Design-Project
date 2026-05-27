@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    background-color: lightskyblue;
+}
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    z-index: 3;
+}
+.header {
+    width: 100%;
+    height: 130px;
+    background-color: dodgerblue;
+    display: inline-block;
+    position: relative;
+    top: 47px;
+    z-index: 2; /*layering*/
+    text-align: center;
+    border: 2px solid darkblue;
+}
+.left_dolphin{
+    position: relative;
+    top: -63px;
+    left: 25px;
+    z-index: 2;
+    border: 2px solid darkblue;
+}
+.right_dolphin{
+    position: relative;
+    top: -63px;
+    left: 850px;
+    z-index: 2;
+    border: 2px solid darkblue;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /*display cannot pass the height and width of the document*/
+    background-color: dodgerblue;
+}
+ul li {
+    float: left; /*shifts to the left*/
+}
+ul li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    border: 1px solid darkblue;
+}
+ul li a:hover {
+    background-color: rgb(196, 196, 239);
+}
+.top_text1 {
+    position: relative;
+    left: 60px;
+    text-align: center;
+    border: 2px solid black;
+    width: 1150px;
+}
+.website {
+    position: relative;
+    top: 10px;
+    left: 20px;
+    width: 800px;
+    padding: 10px 10px;
+}
+.kierio_profile {
+    position: relative;
+    top: -420px;
+    left: 900px;
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+}
+.taslabz {
+    position: relative;
+    top: -200px;
+    left: 696px;
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+}

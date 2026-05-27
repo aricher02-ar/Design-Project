@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    background-color: lightskyblue;
+}
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    z-index: 3;
+}
+.header {
+    width: 100%;
+    height: 130px;
+    background-color: dodgerblue;
+    display: inline-block;
+    position: relative;
+    top: 47px;
+    z-index: 2; /*layering*/
+    text-align: center;
+    border: 2px solid darkblue;
+}
+.left_dolphin{
+    position: relative;
+    top: -63px;
+    left: 25px;
+    z-index: 2;
+    border: 2px solid darkblue;
+}
+.right_dolphin{
+    position: relative;
+    top: -63px;
+    left: 850px;
+    z-index: 2;
+    border: 2px solid darkblue;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /*display cannot pass the height and width of the document*/
+    background-color: dodgerblue;
+}
+ul li {
+    float: left; /*shifts to the left*/
+}
+ul li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    border: 1px solid darkblue;
+}
+ul li a:hover {
+    background-color: rgb(196, 196, 239);
+}
+.top_text1 {
+    position: relative;
+    left: 120px;
+    width: 1000px;
+    border: 2px solid black;
+    text-align: center;
+    padding: 5px 5px;
+}
+.region {
+    position: relative;
+    top: 30px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /*display cannot pass the height and width of the document*/
+    background-color: lightskyblue;
+}
+.region2 {
+    float: none;
+    position: relative;
+    left: 130px;
+    padding: 5px 5px;
+}
+.top_text2 {
+    position: relative;
+    top: -80px;
+    left: 500px;
+    width: 600px;
+    border: 2px solid black;
+    text-align: center;
+    padding: 5px 5px;
+}
+.gecko_line {
+    position: relative;
+    border: 2px solid black;
+}
+.setting_title {
+    position: relative;
+    top: 10px;
+    text-align: center;
+}
+.gecko_step1{
+    position: relative;
+    top: 40px;
+    left: 20px;
+    width: 300px;
+    border: 2px solid black;
+}
+.gecko_step2 {
+    position: relative;
+    top: -19px;
+    left: 340px;
+    width: 300px;
+    border: 2px solid black;
+}
+.gecko_step2_5 {
+    position: relative;
+    top: -185px;
+    left: 670px;
+    width: 300px;
+    border: 2px solid black;
+}
+.gecko_note {
+    position: relative;
+    top: -333px;
+    left: 1000px;
+    width: 200px;
+    border: 2px solid black;
+}
+.gecko_line2 {
+    position: relative;
+    top: -300px;
+    border: 2px solid black;
+}
+.gecko_explain {
+    position: relative;
+    text-align: center;
+    top: -280px;
+}
+.gecko_explain1 {
+    position: relative;
+    top: -250px;
+    left: 10px;
+    width: 800px;
+    padding: 10px 10px;
+}
+.track_name {
+    position: relative;
+    top: -600px;
+    left: 810px;
+    width: 400px;
+    height: 200px;
+    border:2px solid black;
+}
